@@ -1,4 +1,4 @@
-# Deep Learning – Techniques de Régularisation
+# Deep Learning – Regularization Techniques
 
 ## Description
 This project explores regularization techniques in Deep Learning using a Convolutional Neural Network (CNN) trained on the MNIST dataset with PyTorch.
